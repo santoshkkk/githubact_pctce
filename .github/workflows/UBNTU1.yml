@@ -1,0 +1,10 @@
+name: Ci My first workflo
+on: push
+job:
+ job-1:
+   runs-on: ubuntu-latest
+   step:
+   - name: Step 1
+	   run: echo "Helo step 1"
+   - name: Step 2
+     run: echo " Hello from step 2"
